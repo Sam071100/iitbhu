@@ -11,12 +11,13 @@
   <script src="js/site.js" defer></script>
 </head>
 <body>
-  <a class="skip" href="#journey">Skip to career history</a>
+  <a class="skip" href="#about">Skip to About</a>
   <header class="site-header">
     <div class="bar">
       <a href="#home" class="brand"><img src="img/world/avatar.png" alt="">samrat<span>.dev</span></a>
       <nav id="navigation" aria-label="Main">
         <a href="#home" aria-current="location">Home</a>
+        <a href="#about">About</a>
         <a href="#journey">Journey</a>
         <a href="#projects">Projects</a>
         <a href="blog.html">Blog</a>
@@ -71,9 +72,34 @@
         </button>
         <a class="sign" href="#journey" aria-label="Follow the sign to my journey"><img src="img/world/sign.png" alt=""></a>
       </div>
-      <a href="#journey" class="ground"><span>Scroll to explore</span>
+      <a href="#about" class="ground"><span>Scroll to explore</span>
         <svg viewBox="0 0 18 10" aria-hidden="true"><path d="m1 1 8 7 8-7" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
       </a>
+    </section>
+
+    <section id="about" class="section about" aria-labelledby="about-title">
+      <div class="bio">
+        <div class="eyebrow"><img src="img/world/heart.png" alt=""> About me</div>
+        <h2 id="about-title">Hi, I’m Shubham<span>.</span></h2>
+        <p>I’m a software engineer in Tokyo building <strong>Rakuten Cloud Platform</strong>. I started out making mobile apps at IIT (BHU) Varanasi, then moved into backend development. Today I write Kubernetes operators in Go and tune Linux for real-time workloads.</p>
+        <p>I love tracking down stubborn bugs. Why would a Linux install work once and fail on every retry? I traced that one to a mount the installer left behind and <a href="blog.html#bootc">contributed the fix to bootc</a>.</p>
+        <a class="text-link" href="#contact">Let’s connect →</a>
+      </div>
+      <img class="desk" src="img/world/desk.png" width="208" height="144" alt="Pixel illustration of Shubham coding at his desk overlooking Tokyo at night.">
+      <dl class="skills">
+        <div>
+          <dt><img src="img/world/terminal.png" alt="">Languages</dt>
+          <dd>Go, Python, C/C++ and Rust</dd>
+        </div>
+        <div>
+          <dt><img src="img/world/cloud-server.png" alt="">Cloud &amp; systems</dt>
+          <dd>Linux, Kubernetes and Docker</dd>
+        </div>
+        <div>
+          <dt><img src="img/world/database.png" alt="">Backend &amp; data</dt>
+          <dd>FastAPI, PostgreSQL and Redis</dd>
+        </div>
+      </dl>
     </section>
 
     <section id="journey" class="section journey">

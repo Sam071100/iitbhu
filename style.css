@@ -136,7 +136,7 @@ h1::after {left:auto;right:-7%;top:48%;animation-delay:-1.5s}
 .ground svg {width:14px;animation:down 1.5s infinite}
 @keyframes down {50%{translate:0 3px}}
 
-/* Journey */
+/* Portfolio sections */
 .section,footer,.blog-inner {width:min(88%,var(--width));margin:auto}
 .section {padding:clamp(68px,9vw,124px) 0}
 .section + .section,footer {border-top:1px solid var(--line)}
@@ -144,6 +144,27 @@ h1::after {left:auto;right:-7%;top:48%;animation-delay:-1.5s}
 .eyebrow {gap:10px}
 .eyebrow img {height:22px}
 h2,.blog h1 {font:400 clamp(54px,6.3vw,96px)/.96 var(--pixel);margin:12px 0 32px}
+
+/* About */
+.about {
+  display:grid;grid-template-columns:1.15fr 1fr;align-items:center;
+  gap:clamp(32px,4vw,58px) 7%;padding-block:clamp(56px,6vw,90px)
+}
+.bio h2 {font-size:clamp(48px,5.8vw,80px);margin-bottom:20px}
+.bio h2 span,.bio p a:hover {color:var(--gold)}
+.bio strong {color:var(--ink)}
+.bio p a {color:var(--mint);text-decoration:underline;text-underline-offset:4px}
+.desk {width:100%;height:auto;border-radius:16px;border:3px solid #4b437e;box-shadow:0 6px #04051b}
+.skills {
+  grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;
+  margin:0;padding:28px 0 0;border-top:1px solid var(--line)
+}
+.skills div {position:relative;padding-left:56px}
+.skills img {width:42px;position:absolute;top:4px;left:0}
+.skills dt {font-weight:700;font-size:18px}
+.skills dd {margin:5px 0 0;color:var(--text);line-height:1.5}
+
+/* Journey */
 .journey {display:grid;grid-template-columns:42% 1fr;gap:10%;align-items:start}
 .journey-overview {position:sticky;top:calc(var(--header) + 7vh)}
 .stage {
@@ -250,6 +271,11 @@ body:has(dialog[open]) {overflow:hidden}
   .resume {padding:9px 13px}
   .bar nav {gap:18px}
   .bar nav a {font-size:15px}
+  .about {column-gap:5%}
+  .skills {gap:18px}
+  .skills div {padding-left:44px}
+  .skills img {width:34px}
+  .skills dd {font-size:14px}
   .cards {grid-template-columns:repeat(2,minmax(0,1fr))}
   .journey {gap:6%}
   .sign {left:76%}
@@ -258,7 +284,7 @@ body:has(dialog[open]) {overflow:hidden}
   :root {--header:70px}
   .bar {grid-template-columns:1fr auto;gap:4px}
   .menu {display:grid}
-  .bar nav {display:none;position:absolute;top:100%;left:0;right:0;padding:12px 5% 25px;gap:0;background:var(--bg);box-shadow:0 15px 30px #07062048}
+  .bar nav {display:none;position:absolute;top:100%;left:0;right:0;max-height:calc(100dvh - var(--header));overflow-y:auto;padding:12px 5% 25px;gap:0;background:var(--bg);box-shadow:0 15px 30px #07062048}
   .bar:has(.menu[aria-expanded=true]) nav {display:grid}
   .bar nav a {padding:14px 0;font-size:18px}
   .bar nav a[aria-current]::after {display:none}
@@ -271,6 +297,12 @@ body:has(dialog[open]) {overflow:hidden}
   .clouds i:nth-child(2){top:53%}
   .clouds i:nth-child(4){top:60%}
   #jump {left:39%}
+  .about {grid-template-columns:1fr;max-width:620px}
+  .desk {max-width:510px;justify-self:center}
+  .skills {grid-template-columns:1fr;gap:22px}
+  .skills div {padding-left:54px}
+  .skills img {width:40px}
+  .skills dd {font-size:15px;margin-top:2px}
   .journey {display:block;padding-top:0}
   .journey-overview {z-index:2;top:var(--header);padding:12px 0 0;background:var(--bg);box-shadow:0 8px 20px var(--bg)}
   .journey-overview .eyebrow {display:none}
