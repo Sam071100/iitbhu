@@ -155,14 +155,12 @@ h2,.blog h1 {font:400 clamp(54px,6.3vw,96px)/.96 var(--pixel);margin:12px 0 32px
 .bio strong {color:var(--ink)}
 .bio p a {color:var(--mint);text-decoration:underline;text-underline-offset:4px}
 .desk {width:100%;height:auto;border-radius:16px;border:3px solid #4b437e;box-shadow:0 6px #04051b}
-.skills {
-  grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;
-  margin:0;padding:28px 0 0;border-top:1px solid var(--line)
-}
-.skills div {position:relative;padding-left:56px}
-.skills img {width:42px;position:absolute;top:4px;left:0}
-.skills dt {font-weight:700;font-size:18px}
-.skills dd {margin:5px 0 0;color:var(--text);line-height:1.5}
+#skills {grid-column:1/-1;border-top:1px solid var(--line);padding-top:36px}
+#skills-title {margin:0 0 28px;font:400 clamp(42px,4vw,56px)/1 var(--pixel);letter-spacing:normal}
+.skills {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 4%;margin:0}
+.skills img {width:34px;height:34px;object-fit:contain;flex:none}
+.skills dt {display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px}
+.skills dd {margin:8px 0 0;color:var(--text);line-height:1.65;text-wrap:pretty}
 
 /* Journey */
 .journey {display:grid;grid-template-columns:42% 1fr;gap:10%;align-items:start}
@@ -272,10 +270,7 @@ body:has(dialog[open]) {overflow:hidden}
   .bar nav {gap:18px}
   .bar nav a {font-size:15px}
   .about {column-gap:5%}
-  .skills {gap:18px}
-  .skills div {padding-left:44px}
-  .skills img {width:34px}
-  .skills dd {font-size:14px}
+  .skills {grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 5%}
   .cards {grid-template-columns:repeat(2,minmax(0,1fr))}
   .journey {gap:6%}
   .sign {left:76%}
@@ -299,10 +294,8 @@ body:has(dialog[open]) {overflow:hidden}
   #jump {left:39%}
   .about {grid-template-columns:1fr;max-width:620px}
   .desk {max-width:510px;justify-self:center}
-  .skills {grid-template-columns:1fr;gap:22px}
-  .skills div {padding-left:54px}
-  .skills img {width:40px}
-  .skills dd {font-size:15px;margin-top:2px}
+  .skills dt {font-size:17px}
+  .skills dd {font-size:15px}
   .journey {display:block;padding-top:0}
   .journey-overview {z-index:2;top:var(--header);padding:12px 0 0;background:var(--bg);box-shadow:0 8px 20px var(--bg)}
   .journey-overview .eyebrow {display:none}
@@ -318,6 +311,8 @@ body:has(dialog[open]) {overflow:hidden}
 }
 @media(max-width:600px){
   :root {--header:62px}
+  .skills {grid-template-columns:1fr;gap:22px}
+  .skills dd {margin-top:5px}
   .bar {width:93%}
   .tools {gap:3px}
   .brand {font-size:24px;letter-spacing:0}
