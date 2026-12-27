@@ -1,1149 +1,230 @@
-<!DOCTYPE html>
-<html>
-
+<!doctype html>
+<html lang="en">
 <head>
-    <!-- Google Tag Manager -->
-    <script>(function (w, d, s, l, i) {
-            w[l] = w[l] || []; w[l].push({
-                'gtm.start':
-                    new Date().getTime(), event: 'gtm.js'
-            }); var f = d.getElementsByTagName(s)[0],
-                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
-                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
-        })(window, document, 'script', 'dataLayer', 'GTM-W3G8M2H');</script>
-    <!-- End Google Tag Manager -->
-
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <title>Home - Shubham Samrat</title>
-    <meta name="description"
-        content="Hey! I'm Shubham Samrat, a Blockchain enthusiast and Software Development Engineer.">
-
-    <!-- Viewport meta tag for Responsive Web Design -->
-    <meta name="viewport" content="width=device-width, initial-scale=1, minimal-ui">
-
-    <!-- Open Graph meta tags -->
-    <meta property="og:title" content="Shubham Samrat">
-    <meta property="og:description"
-        content="Hey, I'm Shubham Samrat. Building beautiful applications for the Android!.">
-    <meta property="og:image" content="https://pawankolhe.com/img/pawankolhe.jpg">
-    <meta property="og:url" content="https://sam071100.github.io">
-
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.5.0/css/all.css"
-        integrity="sha384-j8y0ITrvFafF4EkV1mPW0BKm6dp3c+J9Fky22Man50Ofxo2wNe5pT1oZejDH9/Dt" crossorigin="anonymous">
-
-    <!-- Fonts -->
-    <link href="https://fonts.googleapis.com/css?family=Open+Sans:400,600,700|Montserrat" rel="stylesheet"
-        type="text/css" property="stylesheet" media="all">
-
-    <!-- Favicon -->
-    <link rel="icon" href="img/favicon.ico">
-    <link rel="apple-touch-icon" href="img/favicon.ico">
-    <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16x16.png">
-    <link rel="manifest" href="img/site.webmanifest">
-
-    <!-- CSS -->
-    <link rel="stylesheet" href="css/main.css" type="text/css">
-    <link rel="stylesheet" href="css/nav.css" type="text/css">
-    <link rel="stylesheet" href="css/footer-distributed.css" type="text/css">
-
-    <!-- Global site tag (gtag.js) - Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-8BV7EQNPTR"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-
-        gtag('config', 'G-8BV7EQNPTR');
-    </script>
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d0d2b">
+  <title>Shubham Samrat · Software Engineer at Rakuten</title>
+  <meta name="description" content="I build Rakuten Cloud Platform in Tokyo. Explore my journey from IIT (BHU) Varanasi to Japan, my systems projects and my open source work on bootc and Kubernetes.">
+  <link rel="icon" href="img/world/avatar.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="js/site.js" defer></script>
 </head>
-
-
 <body>
-    <!-- Google Tag Manager (noscript) -->
-    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W3G8M2H" height="0" width="0"
-            style="display:none;visibility:hidden"></iframe></noscript>
-    <!-- End Google Tag Manager (noscript) -->
-    <!-- Hamburger Menu (for mobile users) -->
-    <div id="hamburger_a">
-        <nav id="navigation_mobile_real">
-            <i id="hamburger" class="fas fa-bars"></i>
-        </nav>
-        <div id="menu">
-            <nav>
-                <a class="anchor-links" onclick="scrollToElement('container1')">About Me</a>
-                <a class="anchor-links" onclick="scrollToElement('container6')">Skills</a>
-                <a class="anchor-links" onclick="scrollToElement('container2')">Projects</a>
-                <a class="anchor-links" onclick="scrollToElement('container3')">Certifications</a>
-                <a class="anchor-links" onclick="scrollToElement('container4')">Contact Me</a>
-            </nav>
-        </div>
+  <a class="skip" href="#journey">Skip to career history</a>
+  <header class="site-header">
+    <div class="bar">
+      <a href="#home" class="brand"><img src="img/world/avatar.png" alt="">Shubham<span>.dev</span></a>
+      <nav id="navigation" aria-label="Main">
+        <a href="#home" aria-current="location">Home</a>
+        <a href="#journey">Journey</a>
+        <a href="#projects">Projects</a>
+        <a href="blog.html">Blog</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="tools">
+        <button class="sound" aria-label="Sound effects" title="Sound effects" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4 5.5 9H2v6h3.5l5.5 5Z"/><path class="off" d="m16 10 5 5m0-5-5 5"/><path class="on" d="M15 8q3 4 0 8m3-11q6 7 0 14"/></svg>
+        </button>
+        <button class="resume" data-resume aria-haspopup="dialog">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Resume
+        </button>
+        <button class="menu" aria-controls="navigation" aria-label="Menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
     </div>
-
-    <!-- For Parallax Effect (Pure CSS) -->
-    <div id="parallax-container">
-
-        <!--==== NAVIGATION ====-->
-        <!-- Logo -->
-        <nav id="navigation_mobile">
-            <a id="pawankolhe_heading_mobile">SS</a>
-        </nav>
-
-        <!-- Navigation Bar (for desktop browsers) -->
-        <nav id="navigation">
-            <a class="anchor-links" onclick="scrollToElement('container1')">About&nbsp;Me</a>
-            <!--
-        --><a class="anchor-links" onclick="scrollToElement('container2')">Projects</a>
-            <!--
-        --><a class="anchor-links" id="pawankolhe_heading">SS</a>
-            <!--
-        --><a class="anchor-links" onclick="scrollToElement('container3')">Certifications</a>
-            <!--
-        --><a class="anchor-links" onclick="scrollToElement('container4')">Contact</a>
-        </nav>
-
-        <!--==== HEADER ====-->
-        <header id="header">
-            <canvas id="canvas"></canvas>
-
-            <div id="header_quote">
-                <p><a href="javascript:void(0)" class="typewrite" data-period="1200"
-                        data-type='[ "Flutter Developer.", "Competitive Programmer.", "IITian.......!", "C++ Developer.", "Cloud Enthusiast.", "Blockchain Developer.", "Open-Source Contributor.", "Problem Solver." ]'><span
-                            class="wrap">Software Engineer.</span></a><span class="cursor">&nbsp;</span></p>
-            </div>
-            <a onclick="scrollToElement('container1')">
-                <div class="scroll-downs">
-                    <div class="mousey">
-                        <div class="scroller"></div>
-                    </div>
-                </div>
-            </a>
-        </header>
-
-        <!--==== ABOUT ME ====-->
-        <div id="container1" class="container">
-            <div class="inner_container">
-                <article class="article clearfix">
-                    <h2 class="title">About Me</h2>
-                    <hr>
-                    <img id="pawankolhe_img" alt="Shubham Samrat" src="img/pawankolhe.jpg">
-                    <p>Hey there! I'm <strong><span><span>Shubham</span>&nbsp;<span>Samrat</span></span></strong>, a
-                        Flutter Developer and an Non-CSE Undergraduate at Indian Institute of Technology (BHU) Varanasi.
-                    </p><br>
-                    <p>I 💛 working with <b>Flutter</b> and <b>Bloc architecture</b>. I enjoy building Android apps and
-                        learning the ecosystem around them. I've been developing apps for several months now and
-                        learning new skills along the way which help me become a better developer.</p><br>
-                    <p>Have worked with Flutter, Dart, Bloc state management, Firebase and many other tools to create
-                        aesthetically pleasing, responsive and functional apps. I can use the power of Cloud Computing
-                        (particularly AWS) to deploy and scale software and IT infrastructure at scale. I pay close
-                        attention to details, and have a great understanding of what it takes to build great
-                        user-centric experiences.</p>
-                    <br>
-                    <p>I enjoy learning new technologies in the ever-changing computer science field and thrive to build
-                        upon my existing knowledge with experience.</p><br>
-                    <p>Get in touch at <a class="underline" id="aboutMeEmail"
-                            href="mailto:shubhamsamrat382@gmail.com">shubhamsamrat382@gmail.com</a></p>
-                    <br>
-
-                    <!-- Other Profile Links -->
-                    <div class="buttonAboutMeBox">
-                        <!-- GitHub -->
-                        <a href="https://github.com/Sam071100" target="_blank"><button class="buttonAboutMe"><i
-                                    class="fab fa-github fa-lg"></i></button></a>
-                        <!-- LinkedIn -->
-                        <a href="https://www.linkedin.com/in/shubham-samrat-sam071100/" target="_blank"><button
-                                class="buttonAboutMe"><i class="fab fa-linkedin-in fa-lg"></i></button></a>
-                        <!-- Twitter -->
-                        <a href="https://twitter.com/samrat071100" target="_blank"><button class="buttonAboutMe"><i
-                                    class="fab fa-twitter fa-lg"></i></button></a>
-                        <!-- Twitter -->
-                        <a href="https://drive.google.com/file/d/1LEqd5TfgPYtzbGlnEPPX45TfjwK7I_Is/view"
-                            target="_blank"><button class="buttonAboutMe"><i class="fas fa-file-pdf"></i></button></a>
-                        <!-- Instagram (hides on mobile) -->
-                        <a href="https://www.instagram.com/shubhamsamrat_07/" target="_blank" class="hideAt500"><button
-                                class="buttonAboutMe"><i class="fab fa-instagram fa-lg"></i></button></a>
-                        <!-- Facebook (hides on mobile) -->
-                        <a href="https://www.facebook.com/shubhamsamrat382" target="_blank" class="hideAt500"><button
-                                class="buttonAboutMe"><i class="fab fa-facebook fa-lg"></i></button></a>
-                        <!-- Codechef (hides on mobile)
-                        <a href="https://www.codechef.com/users/sam071100" target="_blank" class="hideAt500"><button
-                                class="buttonAboutMe"><span class="iconify" data-icon="simple-icons:codechef"
-                                    data-inline="false"></span></button></a> -->
-                    </div>
-                </article>
-
-                <!-- Parallax Images -->
-                <div class="floating-icons" id="floatLayer1">
-                    <img src="img/icons/html-coding.svg" style="width: 400px;" />
-                </div>
-                <div class="floating-icons" id="floatLayer2">
-                    <img src="img/icons/binary-code.svg" style="width: 300px;" />
-                </div>
-            </div>
+  </header>
+  <main>
+    <section id="home" class="hero" aria-labelledby="name">
+      <div class="stars"></div>
+      <div class="clouds" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <div class="meteor" aria-hidden="true"></div>
+      <div class="landscape" aria-hidden="true"><div class="tower-light"></div><div class="train"></div></div>
+      <div class="garden" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <div class="hearts" aria-hidden="true"><i></i><i></i><i></i></div>
+        <h1 id="name">Shubham Samrat</h1>
+        <p class="role">Software Engineer at <a href="#rakuten" title="My work at Rakuten"><strong>Rakuten</strong></a></p>
+        <p class="location">
+          <svg viewBox="0 0 14 17" aria-hidden="true"><path fill="#ff749e" d="M4 0h6v1h2v2h1v2h1v4h-2v2h-1v2H9v2H8v2H6v-2H5v-2H3v-2H2V9H0V5h1V3h1V1h2Z"/><path fill="#341b5b" d="M5 4h4v1h1v3H9v1H5V8H4V5h1Z"/></svg>
+          Tokyo, Japan
+        </p>
+        <div class="actions">
+          <a href="#journey" class="primary button">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M2 1h3v2h3v2h3v2h3v2h-3v2H8v2H5v2H2Z"/></svg>
+            Start Journey
+          </a>
+          <a class="social button" href="https://github.com/Sam071100" aria-label="GitHub profile" title="GitHub">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58l-.01-2.24c-3.34.73-4.04-1.42-4.04-1.42-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.49.99.11-.78.42-1.3.76-1.6-2.66-.31-5.46-1.34-5.46-5.94 0-1.31.47-2.39 1.24-3.23-.12-.3-.54-1.53.12-3.18 0 0 1.01-.32 3.3 1.23a11.52 11.52 0 0 1 6 0c2.29-1.55 3.29-1.23 3.29-1.23.66 1.65.25 2.88.12 3.18.77.84 1.24 1.92 1.24 3.23 0 4.61-2.8 5.63-5.48 5.93.43.37.82 1.1.82 2.22l-.01 3.31c0 .32.22.7.82.58A12 12 0 0 0 12 0Z"/></svg>
+          </a>
+          <a class="social button" href="https://www.linkedin.com/in/sam0711/" aria-label="LinkedIn profile" title="LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M2 1h20a1 1 0 0 1 1 1v20a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1Z"/><path fill="#221b4b" d="M4.5 9h3v10.5h-3Zm5 0h3.1v1.4c.55-.94 1.6-1.68 3.14-1.68 3.21 0 3.8 2.13 3.8 4.89v5.89h-3.2v-5.22c0-1.28-.02-2.9-1.8-2.9-1.81 0-1.9 1.4-1.9 2.81v5.31H9.5Z"/><circle cx="6" cy="5.8" r="1.85" fill="#221b4b"/></svg>
+          </a>
         </div>
+      </div>
+      <div class="play">
+        <button id="jump" title="Jump for coins" aria-label="Jump for coins">
+          <img src="img/world/player.png" class="player" alt="">
+          <span class="coins" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="score" aria-live="polite"></span>
+        </button>
+        <a class="sign" href="#journey" aria-label="Follow the sign to my journey"><img src="img/world/sign.png" alt=""></a>
+      </div>
+      <a href="#journey" class="ground"><span>Scroll to explore</span>
+        <svg viewBox="0 0 18 10" aria-hidden="true"><path d="m1 1 8 7 8-7" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
+      </a>
+    </section>
 
-        <!--==== MY DEV TOOLKIT ====-->
-        <div id="container5" class="container">
-            <div class="inner_container">
-                <article class="article clearfix">
-                    <h2 class="title">My Dev Toolkit</h2>
-                    <hr>
-                    <div class="boxes">
-                        <div class="boxes_img">
-                            <img class="padding_top" style="height: 80px;" src="img/icons/js.png">
-                            <div class="overlay">&nbsp;</div>
-                        </div>
-                        <div class="boxes_text">
-                            <p><b>Flutter</b></p>
-                        </div>
-                    </div>
-
-                    <!-- <div class="boxes">
-                    <div class="boxes_img">
-                        <img class="padding_top" style="height: 8px;" src="img/icons/firebase.png">
-                        <div class="overlay">&nbsp;</div>
-                    </div>
-                    <div class="boxes_text">
-                    	<p><b>Firebase</b></p>
-                    </div>
-                </div> -->
-
-                    <div class="boxes">
-                        <div class="boxes_img">
-                            <img class="padding_top" style="height: 90px;" src="img/icons/firebase.png">
-                            <div class="overlay">&nbsp;</div>
-                        </div>
-                        <div class="boxes_text">
-                            <p><b>Firebase</b></p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_img">
-                            <img class="padding_top" style="height: 80px;" src="img/icons/vscode.png">
-                            <div class="overlay">&nbsp;</div>
-                        </div>
-                        <div class="boxes_text">
-                            <p><b>VS Code</b></p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_img">
-                            <img class="padding_top" style="height: 85px;" src="img/icons/c++.png">
-                            <div class="overlay">&nbsp;</div>
-                        </div>
-                        <div class="boxes_text">
-                            <p><b>C++ </b></p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_img">
-                            <img class="padding_top" style="height: 80px;" src="img/icons/github.png">
-                            <div class="overlay">&nbsp;</div>
-                        </div>
-                        <div class="boxes_text">
-                            <p><b>GitHub</b></p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_img">
-                            <img class="padding_top" style="height: 80px;" src="img/icons/flask.png">
-                            <div class="overlay">&nbsp;</div>
-                        </div>
-                        <div class="boxes_text">
-                            <p><b>Flask</b></p>
-                        </div>
-                    </div>
-
-                </article>
-
-            </div>
+    <section id="journey" class="section journey">
+      <div class="journey-overview">
+        <div class="eyebrow"><img src="img/world/coin.png" alt=""> Career timeline</div>
+        <h2>My journey</h2>
+        <div class="stage" aria-hidden="true">
+          <div class="stage-scenery"></div>
+          <img class="badge" src="img/world/campus.png" alt="">
+          <img src="img/world/player.png" alt="" class="walker">
+          <div class="stage-ground"></div>
+          <span class="level">Level 01</span>
         </div>
-
-        <!--==== SKILLS ====-->
-        <div id="container6" class="container">
-            <div class="inner_container">
-                <article class="article clearfix">
-                    <h2 class="title">Skills</h2>
-                    <hr>
-
-                    <div class="boxes_text">
-                        <p>Programming Languages</p>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_text_light">
-                            <p><span>C</span></p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_text_light">
-                            <p><span>C++</span></p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_text_light">
-                            <p><span>Dart</span></p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_text_light">
-                            <p><span>Python</span></p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_text_light">
-                            <p><span>Rust</span></p>
-                        </div>
-                    </div>
-
-                    <div class="boxes_text">
-                        <p>App Development / Frameworks</p>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_text_light">
-                            <p><span>Flutter</span></p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_text_light">
-                            <p><span>Flask</span></p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_text_light">
-                            <p><span>Django</span></p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_text_light">
-                            <p><span>Node</span></p>
-                        </div>
-                    </div>
-
-                    <!-- <div class="boxes">
-                        <div class="boxes_text_light">
-                            <p><span>Angular</span></p>
-                        </div>
-                    </div> -->
-
-                    <!-- <div class="boxes">
-                        <div class="boxes_text_light">
-                            <p><span>Ionic</span></p>
-                        </div>
-                    </div> -->
-
-                    <!-- <div class="boxes">
-                        <div class="boxes_text_light">
-                            <p><span>Sass</span></p>
-                        </div>
-                    </div> -->
-
-                    <div class="boxes">
-                        <div class="boxes_text_light">
-                            <p><span>Express</span></p>
-                        </div>
-                    </div>
-
-                    <!-- <div class="boxes">
-                        <div class="boxes_text_light">
-                            <p><span>Jest</span></p>
-                        </div>
-                    </div> -->
-
-                    <!-- <div class="boxes">
-                        <div class="boxes_text_light">
-                            <p><span>GraphQL</span></p>
-                        </div>
-                    </div> -->
-
-                    <div class="boxes">
-                        <div class="boxes_text_light">
-                            <p><span>REST API</span></p>
-                        </div>
-                    </div>
-
-                    <!-- <div class="boxes">
-                        <div class="boxes_text_light">
-                            <p><span>Gulp</span></p>
-                        </div>
-                    </div> -->
-
-                    <!-- <div class="boxes">
-                        <div class="boxes_text_light">
-                            <p><span>Rollup</span></p>
-                        </div>
-                    </div> -->
-
-                    <div class="boxes">
-                        <div class="boxes_text_light">
-                            <p><span>Webpack</span></p>
-                        </div>
-                    </div>
-
-                    <!-- <div class="boxes">
-                        <div class="boxes_text_light">
-                            <p><span>Parcel</span></p>
-                        </div>
-                    </div> -->
-
-                    <div class="boxes">
-                        <div class="boxes_text_light">
-                            <p><span>CSS</span></p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_text_light">
-                            <p><span>Bootstrap</span></p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_text_light">
-                            <p><span>HTML</span></p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_text_light">
-                            <p><span>Git</span></p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_text_light">
-                            <p><span>GitHub</span></p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_text_light">
-                            <p><span>PWA</span></p>
-                        </div>
-                    </div>
-
-                    <!-- <div class="boxes">
-                        <div class="boxes_text_light">
-                            <p><span>Firebase</span></p>
-                        </div>
-                    </div> -->
-
-                    <!-- <div class="boxes">
-                        <div class="boxes_text_light">
-                            <p><span>MySQL</span></p>
-                        </div>
-                    </div> -->
-
-                    <div class="boxes">
-                        <div class="boxes_text_light">
-                            <p><span>SEO</span></p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_text_light">
-                            <p><span>Figma</span></p>
-                        </div>
-                    </div>
-
-                    <div class="boxes_text">
-                        <p>Databases</p>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_text_light">
-                            <p><span>Firebase</span></p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_text_light">
-                            <p><span>MongoDB</span></p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_text_light">
-                            <p><span>MySQL</span></p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_text_light">
-                            <p><span>SQLite</span></p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_text_light">
-                            <p><span>PostgreSQL</span></p>
-                        </div>
-                    </div>
-
-                    <div class="boxes_text">
-                        <p>Cloud / DevOps</p>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_text_light">
-                            <p><span>AWS Cloud</span></p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_text_light">
-                            <p><span>Azure</span></p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_text_light">
-                            <p><span>Digital Ocean</span></p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_text_light">
-                            <p><span>Docker</span></p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_text_light">
-                            <p><span>Jenkins</span></p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_text_light">
-                            <p><span>CircleCI</span></p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_text_light">
-                            <p><span>CI/CD</span></p>
-                        </div>
-                    </div>
-
-                </article>
-
-                <!-- Parallax Images -->
-                <div class="floating-icons" id="floatLayer7">
-                    <img src="img/icons/skill.svg" style="width: 850px;" />
-                </div>
-            </div>
-        </div>
-
-        <!--==== INTERNSHIPS====-->
-        <div id="container2" class="container">
-            <div class="inner_container">
-                <article class="article clearfix">
-                    <h2 class="title">Internships</h2>
-                    <hr>
-                    <div class="boxes">
-                        <div class="boxes_img">
-                            <a href="https://github.com/PawanKolhe/calc-2000" target="_blank">
-                                <img alt="Personal Website" src="img/projects/calc2000.jpg" width="300" height="300">
-                                <div class="overlay">&nbsp;</div>
-                            </a>
-                        </div>
-                        <div class="boxes_text">
-                            <p>Calculator <b>chrome extension</b> made to mimic the style of Windows 10 calculator,
-                                created using vanilla JavaScript and CSS.</p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_img">
-                            <a href="https://github.com/PawanKolhe/Personal-Website" target="_blank">
-                                <img alt="Personal Website" src="img/projects/personal-website.jpg" width="300"
-                                    height="300">
-                                <div class="overlay">&nbsp;</div>
-                            </a>
-                        </div>
-                        <div class="boxes_text">
-                            <p>Personal Website to showcase my projects and achievements. Deployed on <b>AWS S3
-                                    bucket</b>, via AWS CodePipeline CI/CD and distribute it through <b>CloudFront
-                                    CDN</b>.</p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_img">
-                            <a href="https://github.com/PawanKolhe/cat-search" target="_blank">
-                                <img alt="Cat Search" src="img/projects/catsearch.jpg" width="300" height="300">
-                                <div class="overlay">&nbsp;</div>
-                            </a>
-                        </div>
-                        <div class="boxes_text">
-                            <p><b>React</b> web application that loads random cats avatars with their respective name
-                                using RoboHash and uinames <b>API</b>.</p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_img">
-                            <a href="https://github.com/PawanKolhe/webbattle-event" target="_blank">
-                                <img alt="HiddenRamp WebBattle" src="img/projects/hiddenramp.jpg" width="300"
-                                    height="300">
-                                <div class="overlay">&nbsp;</div>
-                            </a>
-                        </div>
-                        <div class="boxes_text">
-                            <p>6-page event management <b>static website</b> from scratch in <b>24 hours non-stop</b> as
-                                part of an online web development competition with focus on UI &amp; UX.</p>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- Parallax Images -->
-                <div class="floating-icons" id="floatLayer3">
-                    <img src="img/icons/rocket.svg" style="width: 1050px;" />
-                </div>
-                <div class="floating-icons" id="floatLayer4">
-                    <img src="img/icons/stars.svg" style="width: 300px;" />
-                </div>
-            </div>
-        </div>
-
-        <!--==== PROJECTS ====-->
-        <div id="container2" class="container">
-            <div class="inner_container">
-                <article class="article clearfix">
-                    <h2 class="title">Projects</h2>
-                    <hr>
-
-                    <div class="boxes">
-                        <div class="boxes_img">
-                            <a href="https://play.google.com/store/apps/details?id=com.reportcard.student"
-                                target="_blank">
-                                <img alt="Insta Sam App" src="img/projects/insta.png" width="300"
-                                    height="300">
-                                <div class="overlay">&nbsp;</div>
-                            </a>
-                        </div>
-                        <div class="boxes_text">
-                            <p><b>InstaSam App</b>, a cross-platform mobile app for iOS and Android built with
-                                <b>Ionic</b> and <b>Angular</b>.</p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_img">
-                            <a href="https://github.com/PawanKolhe/color-calendar" target="_blank">
-                                <img alt="Color Calendar" src="img/projects/Rev.jpg" width="300"
-                                    height="300">
-                                <div class="overlay">&nbsp;</div>
-                            </a>
-                        </div>
-                        <div class="boxes_text">
-                            <p><b>Color Calendar</b>, a JavaScript calendar library. A customizable events calendar
-                                component library available on <b>NPM</b> and as CDN.</p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_img">
-                            <a href="https://github.com/PawanKolhe/BoardX" target="_blank">
-                                <img alt="BoardX" src="img/projects/boardx.jpg" width="300" height="300">
-                                <div class="overlay">&nbsp;</div>
-                            </a>
-                        </div>
-                        <div class="boxes_text">
-                            <p><b>BoardX</b> is a kanban board web app for managing project tasks in lists with
-                                drag-n-drop cards.</p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_img">
-                            <a href="https://github.com/MLH-Fellowship/fellow-central" target="_blank">
-                                <img alt="Color Calendar" src="img/projects/fellow-central.jpg" width="300"
-                                    height="300">
-                                <div class="overlay">&nbsp;</div>
-                            </a>
-                        </div>
-                        <div class="boxes_text">
-                            <p>Platform for MLH Fellows to earn points for various activities such as discord
-                                discussions (tracked via discord bot) and attending events. Built using <b>React</b>,
-                                <b>Redux</b>, <b>Flask</b>, and <b>PostgreSQL</b></p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_img">
-                            <a href="https://github.com/AlphaByte-dev/alphabyte-website" target="_blank">
-                                <img alt="AlphaByte website" src="img/projects/AlphaByte-Website.jpg" width="300"
-                                    height="300">
-                                <div class="overlay">&nbsp;</div>
-                            </a>
-                        </div>
-                        <div class="boxes_text">
-                            <p>Website of AlphaByte, student tech community of Amity University Mumbai. Used <b>Gulp</b>
-                                for automating build tasks.</p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_img">
-                            <a href="https://gssoc.tech" target="_blank">
-                                <img alt="Personal Website" src="img/projects/gssoc.jpg" width="300" height="300">
-                                <div class="overlay">&nbsp;</div>
-                            </a>
-                        </div>
-                        <div class="boxes_text">
-                            <p>Website redesign of GSSoC website with added features such as project search and profile
-                                lookup including score calculation based on data fetched from <b>Github REST API</b>.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_img">
-                            <a href="https://github.com/PawanKolhe/amizone-fetch-api" target="_blank">
-                                <img alt="BoardX" src="img/projects/amizoneFetchAPI.jpg" width="300" height="300">
-                                <div class="overlay">&nbsp;</div>
-                            </a>
-                        </div>
-                        <div class="boxes_text">
-                            <p>REST API to fetch data from Amizone using <b>puppeteer</b>, built using <b>Express</b>.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_img">
-                            <a href="https://github.com/PawanKolhe/funsigns-frontend" target="_blank">
-                                <img alt="CherryBite" src="img/projects/funsigns.jpg" width="300" height="300">
-                                <div class="overlay">&nbsp;</div>
-                            </a>
-                        </div>
-                        <div class="boxes_text">
-                            <p>Funsigns is a reward-based web platform where students can enjoy doing assignments while
-                                earning rewards. Build using <b>React</b> & <b>Strapi</b>. Winner of <a
-                                    href="https://incubateind.com/hack/amitymumbai" target="_blank">CIS: AUM</a>
-                                hackathon.</p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_img">
-                            <a href="https://github.com/PawanKolhe/cherry-bite" target="_blank">
-                                <img alt="CherryBite" src="img/projects/cherrybite.jpg" width="300" height="300">
-                                <div class="overlay">&nbsp;</div>
-                            </a>
-                        </div>
-                        <div class="boxes_text">
-                            <p>A website to discover new recipes. Built during MLH Holiday Hacks hackathon. Created
-                                using <b>React</b> and <b>Strapi</b>.</p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_img">
-                            <a href="https://github.com/PawanKolhe/IPL-Data-Challenge" target="_blank">
-                                <img alt="IPL Data Visualization" src="img/projects/socialcops.jpg" width="300"
-                                    height="300">
-                                <div class="overlay">&nbsp;</div>
-                            </a>
-                        </div>
-                        <div class="boxes_text">
-                            <p>IPL Data Visualization dashboard which extracts and visualizes data from IPL dataset
-                                fetched in CSV format. It is a <b>PWA</b> created using <b>ReactJS</b> and
-                                <b>Chart.js</b>.</p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_img">
-                            <a href="https://github.com/PawanKolhe/calc-2000" target="_blank">
-                                <img alt="Personal Website" src="img/projects/calc2000.jpg" width="300" height="300">
-                                <div class="overlay">&nbsp;</div>
-                            </a>
-                        </div>
-                        <div class="boxes_text">
-                            <p>Calculator <b>chrome extension</b> made to mimic the style of Windows 10 calculator,
-                                created using vanilla JavaScript and CSS.</p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_img">
-                            <a href="https://github.com/PawanKolhe/Personal-Website" target="_blank">
-                                <img alt="Personal Website" src="img/projects/personal-website.jpg" width="300"
-                                    height="300">
-                                <div class="overlay">&nbsp;</div>
-                            </a>
-                        </div>
-                        <div class="boxes_text">
-                            <p>Personal Website to showcase my projects and achievements. Deployed on <b>AWS S3
-                                    bucket</b>, via AWS CodePipeline CI/CD and distribute it through <b>CloudFront
-                                    CDN</b>.</p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_img">
-                            <a href="https://github.com/PawanKolhe/cat-search" target="_blank">
-                                <img alt="Cat Search" src="img/projects/catsearch.jpg" width="300" height="300">
-                                <div class="overlay">&nbsp;</div>
-                            </a>
-                        </div>
-                        <div class="boxes_text">
-                            <p><b>React</b> web application that loads random cats avatars with their respective name
-                                using RoboHash and uinames <b>API</b>.</p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_img">
-                            <a href="https://github.com/PawanKolhe/webbattle-event" target="_blank">
-                                <img alt="HiddenRamp WebBattle" src="img/projects/hiddenramp.jpg" width="300"
-                                    height="300">
-                                <div class="overlay">&nbsp;</div>
-                            </a>
-                        </div>
-                        <div class="boxes_text">
-                            <p>6-page event management <b>static website</b> from scratch in <b>24 hours non-stop</b> as
-                                part of an online web development competition with focus on UI &amp; UX.</p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_img">
-                            <a href="https://github.com/PawanKolhe/PUBG-Tournament" target="_blank">
-                                <img alt="PUBG Tournament Registration Website" src="img/projects/projectPUBG.jpg"
-                                    width="300" height="300">
-                                <div class="overlay">&nbsp;</div>
-                            </a>
-                        </div>
-                        <div class="boxes_text">
-                            <p>Tournament Info &amp; Registration Page <b>HTML5 and CSS template</b> created for a PUBG
-                                tournament with interactive <b>form validation</b>.</p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_img">
-                            <a href="https://github.com/PawanKolhe/rocket-league-india" target="_blank">
-                                <img alt="Rocket League India" src="img/projects/rocketleagueindia.jpg" width="300"
-                                    height="300">
-                                <div class="overlay">&nbsp;</div>
-                            </a>
-                        </div>
-                        <div class="boxes_text">
-                            <p><b>Static Website</b> and <b>Logo</b> for Rocket League India, a gaming community based
-                                around the game Rocket League.</p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_img">
-                            <a href="https://github.com/PawanKolhe/brookside-mechanical" target="_blank">
-                                <img alt="Brookside Mechanical" src="img/projects/brookside.jpg" width="300"
-                                    height="300">
-                                <div class="overlay">&nbsp;</div>
-                            </a>
-                        </div>
-                        <div class="boxes_text">
-                            <p><b>Static Website</b> and <b>Logo</b> for a refrigeration and heating company.</p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_img">
-                            <a href="https://github.com/PawanKolhe/Fee-Management-System" target="_blank">
-                                <img alt="Fee Management System" src="img/projects/project1.jpg" width="300"
-                                    height="300">
-                                <div class="overlay">&nbsp;</div>
-                            </a>
-                        </div>
-                        <div class="boxes_text">
-                            <p><b>Fee Management System</b> which allows students to pay tuition fees and an admin panel
-                                to manage and track student accounts. <b>PHP</b> used for backend and session
-                                management.</p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_img">
-                            <a href="https://drive.google.com/file/d/1gqK_Md-L-2jPp_glazdbVgnVxYfqdjz8/view?usp=sharing"
-                                target="_blank">
-                                <img alt="1NE Sponsor Pack" src="img/projects/1ne-sponsor-pack.jpg" width="300"
-                                    height="300">
-                                <div class="overlay">&nbsp;</div>
-                            </a>
-                        </div>
-                        <div class="boxes_text">
-                            <p>Fully designed the <b>Sponsorship Deck</b> for an eSports tournament, the Asia Pro
-                                League.</p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_img">
-                            <a href="https://drive.google.com/drive/folders/1ETWrX1voFogcnppX-b-BhYq1jT5bDyRT?usp=sharing"
-                                target="_blank">
-                                <img alt="Heuristic UX Evaluation Report" src="img/projects/ux-coursera.jpg" width="300"
-                                    height="300">
-                                <div class="overlay">&nbsp;</div>
-                            </a>
-                        </div>
-                        <div class="boxes_text">
-                            <p><b>Heuristic UX Evaluation Report</b> of the Coursera Discussion Board.</p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_img">
-                            <a href="https://drive.google.com/file/d/1f0ySYmbi0X9zdPL7heAlWaSONciCE2MU/view?usp=sharing"
-                                target="_blank">
-                                <img alt="10000 floor elevator" src="img/projects/elevator.jpg" width="300"
-                                    height="300">
-                                <div class="overlay">&nbsp;</div>
-                            </a>
-                        </div>
-                        <div class="boxes_text">
-                            <p><b>Interface sketches</b> for 10,000 floor elevator (UX Project).</p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_img">
-                            <a href="https://drive.google.com/open?id=1h4S0TRi7aEItRCehA5LGGRYUSJfjipco"
-                                target="_blank">
-                                <img alt="bWAPP" src="img/projects/insta.png" width="300" height="300">
-                                <div class="overlay">&nbsp;</div>
-                            </a>
-                        </div>
-                        <div class="boxes_text">
-                            <p>Exploiting and Protecting Web Application project <b>security report</b> of exploiting
-                                buggy web application named bWAPP.</p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_img">
-                            <a href="https://github.com/Sam071100/Exploratory-Project"
-                                target="_blank">
-                                <img alt="Network Security" src="img/projects/min_proj.png" width="300"
-                                    height="300">
-                                <div class="overlay">&nbsp;</div>
-                            </a>
-                        </div>
-                        <div class="boxes_text">
-                            <p>Mining Components Failure Optimization using <b>Naive Bayes Method</b>.</p>
-                        </div>
-                    </div>
-
-                    <div class="boxes">
-                        <div class="boxes_img">
-                            <a href="https://1neluxury.com" target="_blank">
-                                <img alt="1NE Luxury" src="img/projects/proj2.png" width="300" height="300">
-                                <div class="overlay">&nbsp;</div>
-                            </a>
-                        </div>
-                        <div class="boxes_text">
-                            <p><b>Wordpress website</b> using pre-made theme for 1NE Luxury, customized with custom CSS
-                                and Javascript.</p>
-                        </div>
-                    </div>
-
-
-                </article>
-
-                <!-- Parallax Images -->
-                <div class="floating-icons" id="floatLayer3">
-                    <img src="img/icons/rocket.svg" style="width: 1050px;" />
-                </div>
-                <div class="floating-icons" id="floatLayer4">
-                    <img src="img/icons/stars.svg" style="width: 300px;" />
-                </div>
-            </div>
-        </div>
-
-        <!--==== CERTIFICATIONS ====-->
-        <div id="container3" class="container">
-            <div class="inner_container">
-                <h2 class="title">Certifications</h2>
-                <hr>
-                <div>
-                    <!-- <div class="box"><a href="img/certifications/AWS-SAA-large.png"><img
-                                alt="AWS Certified Solutions Architect Associate"
-                                src="img/certifications/AWS-SAA-small.jpg"></a></div>
-                    <div class="box"><a href="img/certifications/cloud-devops.png"><img
-                                alt="Udacity Cloud DevOps Engineer Nanodegree"
-                                src="img/certifications/cloud-devops.jpg"></a></div>
-                    <div class="box"><a href="img/certifications/CCNA-large.png"><img
-                                alt="Cisco Certified Network Associate" src="img/certifications/CCNA-small.jpg"></a>
-                    </div>
-                    <div class="box"><a href="img/certifications/Stanford-ACS-large.png"><img
-                                alt="Cisco Certified Network Associate"
-                                src="img/certifications/Stanford-ACS-small.jpg"></a></div>
-                    <div class="box"><a href="img/certifications/AWS-CPP-large.png"><img
-                                alt="AWS Certified Cloud Practitioner" src="img/certifications/AWS-CPP-small.jpg"></a>
-                    </div>
-                    <div class="box"><a
-                            href="https://www.coursera.org/account/accomplishments/records/SXJZN97JRZUG"><img
-                                alt="Coursera Computational Thinking"
-                                src="img/certifications/Coursera-Comp_Thinking.jpg"></a></div>
-                    <div class="box"><a
-                            href="https://www.coursera.org/account/accomplishments/records/JPW6E7B3HJRL"><img
-                                alt="Coursera UX" src="img/certifications/Coursera_UX_1-1.jpg"></a></div>
-                    <div class="box"><a
-                            href="https://www.freecodecamp.org/certification/pawankolhe/responsive-web-design"><img
-                                alt="FreeCodeCamp" src="img/certifications/FCC_RWD.jpg"></a></div>
-                    <div class="box"><a href="img/certifications/MTA-large.png"><img
-                                alt="Microsoft Technology Associate" src="img/certifications/MTA-small.jpg"></a></div>
-                    <div class="box"><a href="img/certifications/digital-unlocked-large.png"><img alt="Digital Unlocked"
-                                src="img/certifications/digital-unlocked-small.jpg"></a></div>
-                </div> -->
-
-                <!-- Parallax Images -->
-                <div class="floating-icons" id="floatLayer5">
-                    <img src="img/icons/medal.svg" style="width: 650px;" />
-                </div>
-                <div class="floating-icons" id="floatLayer6">
-                    <img src="img/icons/shining.svg" style="width: 250px;" />
-                </div>
-            </div>
-        </div>
-
-        <!--==== CONTACT ME ====-->
-        <div id="container4" class="container">
-            <div class="inner_container">
-
-                <h2 class="title">Contact Me</h2>
-                <hr>
-
-                <div class="grid-container">
-                    <div class="grid-child item-big">
-                        <div class="grid-item-title">Message Me</div>
-                        <div class="grid-item-content">
-                            <form id="formRegister" name="formRegister" class="form-content" method="post"
-                                action="https://formspree.io/f/mpzkloyo">
-                                <div class="form-row">
-                                    <div class="form-group">
-                                        <label>Your Name</label>
-                                        <input type="text" id="fm-name-1" name="_name" pattern="[a-zA-Z\s]+"
-                                            placeholder="First and Last">
-                                    </div>
-                                    <div class="form-group">
-                                        <label>Your Email*</label>
-                                        <input type="email" id="fm-email" name="_replyto"
-                                            pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,4}"
-                                            placeholder="email@domain.tld" required>
-                                    </div>
-                                </div>
-                                <div class="form-row">
-                                    <div class="form-group">
-                                        <label>Message*</label>
-                                        <textarea name="message" rows="3"
-                                            placeholder="Got a question? I'd love to hear from you. Send me a message and I'll respond as soon as possible."
-                                            required></textarea>
-                                    </div>
-                                </div>
-                                <div class="form-row">
-                                    <div class="form-group">
-                                        <button id="fm-submit" class="form-button" type="submit">Send</button>
-                                    </div>
-                                </div>
-                            </form>
-                        </div>
-                    </div>
-                    <div class="grid-right-item grid-child item-email">
-                        <div class="grid-item-title">Email</div>
-                        <div class="grid-item-content">
-                            <a class="grid-item-content-text underline"
-                                href="mailto:shubhamsamrat382@gmail.com">shubhamsamrat382@gmail.com</a>
-                            <img class="grid-item-icon" src="img/icons/email.svg">
-                        </div>
-                    </div>
-                    <div class="grid-child grid-right-item item-phone">
-                        <div class="grid-item-title">Twitter</div>
-                        <div class="grid-item-content">
-                            <a class="grid-item-content-text underline" target="_blank"
-                                href="https://twitter.com/samrat071100">@samrat071100</a>
-                            <img class="grid-item-icon" src="img/icons/twitter.svg">
-                        </div>
-                    </div>
-                    <div class="grid-child grid-right-item item-city">
-                        <div class="grid-item-title">Let's Have Coffee</div>
-                        <div class="grid-item-content">
-                            <a class="grid-item-content-text underline" target="_blank"
-                            href="https://www.google.co.in/maps/place/Visakhapatnam,+Andhra+Pradesh/@17.7386225,83.1225043,52505m/data=!3m2!1e3!4b1!4m5!3m4!1s0x3a39431389e6973f:0x92d9c20395498468!8m2!3d17.6868159!4d83.2184815!5m1!1e4">Vizag, India</a>
-                            <!-- <span class="grid-item-content-text">Vizag, India</span> -->
-                            <img class="grid-item-icon" src="img/icons/location.svg">
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!--==== EMPTY BLUE SPACE ====-->
-        <div id="container7" class="container">
-            <div class="inner_container">
-                <div class="social">
-                </div>
-            </div>
-        </div>
-
-        <!--==== FOOTER ====-->
-        <footer class="footer-distributed">
-            <div class="footer-right">
-                <a href="https://www.facebook.com/shubhamsamrat382" target="_blank"><i class="fab fa-facebook"></i></a>
-                <a href="https://twitter.com/samrat071100" target="_blank"><i class="fab fa-twitter"></i></a>
-                <a href="https://dribbble.com/" target="_blank"><i class="fab fa-dribbble"></i></a>
-                <a href="https://www.instagram.com/shubhamsamrat_07/" target="_blank"><i
-                        class="fab fa-instagram"></i></a>
-                <a href="https://www.youtube.com/channel/UCImi0BURzo4HWn2ofCtOSGw" target="_blank"><i
-                        class="fab fa-youtube"></i></a>
-                <a href="https://www.linkedin.com/in/shubham-samrat-sam071100/" target="_blank"><i
-                        class="fab fa-linkedin"></i></a>
-                <a href="https://github.com/Sam071100" target="_blank"><i class="fab fa-github"></i></a>
-                <a href="https://www.freecodecamp.org/sam071100" target="_blank"><i
-                        class="fab fa-free-code-camp"></i></a>
-                <a href="https://codepen.io//" target="_blank"><i class="fab fa-codepen"></i></a>
-                <a href="https://www.hackerrank.com/" target="_blank"><i class="fab fa-hackerrank"></i></a>
-                <a href="https://www.codechef.com/users/" target="_blank"><span class="iconify"
-                        data-icon="simple-icons:codechef" data-inline="false"></span></a>
-            </div>
-            <div class="footer-left">
-                <p><b>🕉 © Copyright 2022</b>| Handcrafted by <b>Shubham Samrat</b> with ☕☕🧡💤| All rights reserved</p>
-            </div>
-        </footer>
-    </div>
-
-    <!-- Back to Top button -->
-    <a onclick="scrollToElement('header')" class="anchor-links">
-        <nav id="go_to_top_button">
-            <i class="fas fa-arrow-up fa-lg"></i>
-        </nav>
-    </a>
-
-    <!--==== SCRIPTS ====-->
-    <script src="https://code.jquery.com/jquery-3.4.1.min.js"
-        integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script>
-    <script src="https://code.iconify.design/1/1.0.7/iconify.min.js"></script>
-    <script src="js/common.js"></script>
-    <script src="js/canvas.js"></script>
+        <nav class="levels" aria-label="Journey checkpoints"></nav>
+      </div>
+      <ol class="timeline">
+        <li id="college" data-scene="campus">
+          <span class="date">August 2019</span>
+          <h3>IIT (BHU) Varanasi</h3>
+          <h4>Bachelor of Technology</h4>
+          <p>I started college in Varanasi, India. Over the next four years I went from building mobile apps to contributing to open source.</p>
+        </li>
+        <li id="paymatrix" data-scene="phone">
+          <span class="date">May – July 2021</span>
+          <h3>Paymatrix</h3>
+          <h4>Application Development Intern</h4>
+          <p>My first internship was in Flutter. I redesigned core screens, moved app modules to the BLoC pattern and migrated them to Dart’s null safety.</p>
+        </li>
+        <li id="bitcoin" data-scene="bitcoin">
+          <span class="date">July – September 2021</span>
+          <h3>Summer of Bitcoin</h3>
+          <h4>Open Source Developer Intern · Revault</h4>
+          <p>I joined a cohort of 51 developers, studied Bitcoin Core and ported the Python functional tests for Revault’s Rust daemon to Windows.</p>
+          <a class="text-link" href="https://github.com/revault/revaultd/pull/268">Revault contribution ↗</a>
+        </li>
+        <li id="frazor" data-scene="chat">
+          <span class="date">December 2021 – February 2022</span>
+          <h3>Frazor</h3>
+          <h4>Backend Developer Intern</h4>
+          <p>I built Flask and FastAPI services for a WhatsApp messaging platform, integrated third-party APIs and developed a dashboard for client analytics.</p>
+        </li>
+        <li id="speedlabs" data-scene="books">
+          <span class="date">May – July 2022</span>
+          <h3>SpeEdLabs</h3>
+          <h4>Software Developer Intern</h4>
+          <p>I added drawing and audio recording to a Flutter app for teachers. I also built Express.js APIs for student analytics using MySQL and Amazon S3.</p>
+        </li>
+        <li id="graduation" data-scene="cap">
+          <span class="date">October 2023</span>
+          <h3>Graduation</h3>
+          <h4>IIT (BHU) Varanasi · 8.67/10 CPI</h4>
+          <p>I finished my B.Tech. A highlight from my time at IIT was winning first place at the Algorand Foundation’s Algo HackJam in 2022.</p>
+        </li>
+        <li id="japan" data-scene="plane">
+          <span class="date">December 22, 2023</span>
+          <h3>Moving to Tokyo</h3>
+          <h4>India → Japan</h4>
+          <p>After college I moved to Japan to start my first full-time engineering role. My focus shifted from building apps to the infrastructure they run on.</p>
+        </li>
+        <li id="rakuten" data-scene="cloud-server">
+          <span class="date">January 2024 – Present</span>
+          <h3>Rakuten Group</h3>
+          <h4>Software Engineer · Rakuten Cloud Platform</h4>
+          <p>I develop Rakuten’s in-house cloud platform, a bare-metal Kubernetes environment spanning more than 15,000 servers. I write Go operators, build bootable Linux images and tune systems for real-time workloads.</p>
+          <button class="text-link" data-resume aria-haspopup="dialog">Choose a role-specific resume ↓</button>
+        </li>
+      </ol>
+    </section>
+    <section id="projects" class="section projects">
+      <div class="eyebrow"><img src="img/world/star.png" alt=""> Engineering</div>
+      <h2>Selected projects</h2>
+      <div class="filters" aria-label="Filter projects" role="group">
+        <button data-filter="all" aria-pressed="true">All work</button>
+        <button data-filter="open">Open source</button>
+        <button data-filter="cloud">Cloud platform</button>
+        <button data-filter="personal">Personal</button>
+      </div>
+      <div class="cards">
+        <article data-category="open">
+          <img src="img/world/terminal.png" alt=""><small>Rust · Linux</small>
+          <h3>bootc</h3>
+          <p>I fixed a mount that leaked onto the host and broke repeat installs. My upstream patch includes a booted integration test.</p>
+          <a class="text-link" href="blog.html#bootc">Read the story →</a>
+        </article>
+        <article data-category="cloud">
+          <img src="img/world/bot.png" alt=""><small>Python · FastAPI · PostgreSQL</small>
+          <h3>RCP Agentic Assistant</h3>
+          <p>I built an assistant that cites Rakuten Cloud Platform docs and code. It searches 23,000 passages and runs as an autoscaling Kubernetes service.</p>
+          <details><summary>How it works</summary><p>The service uses LangChain and ChromaDB to retrieve context. An evaluation suite helped me improve correct responses on a set of 16 code questions from 3 to 16.</p></details>
+        </article>
+        <article data-category="open">
+          <img src="img/world/wheel.png" alt=""><small>Go · Kubernetes SIG Node</small>
+          <h3>Topology Manager</h3>
+          <p>I reviewed a kubelet optimization for CPU and memory placement. I verified its decisions against the full search and benchmarked the fallback.</p>
+          <a class="text-link" href="https://github.com/kubernetes/kubernetes/pull/137701#pullrequestreview-5642077500">Read my review ↗</a>
+        </article>
+        <article data-category="cloud">
+          <img src="img/world/cloud-server.png" alt=""><small>bootc · RHEL · GitLab CI</small>
+          <h3>Bootable OS images</h3>
+          <p>I built a RHEL 9 image that brings a bare-metal server into Kubernetes in 23 minutes, down from two to three hours.</p>
+          <details><summary>How it works</summary><p>The image replaces a 649-task Ansible run. My CI pipeline runs 68 checks and 33 image tests. Hosts can upgrade atomically or roll back with one command.</p></details>
+        </article>
+        <article data-category="cloud">
+          <img src="img/world/cpu.png" alt=""><small>C · PREEMPT_RT · perf</small>
+          <h3>Low-latency Linux</h3>
+          <p>I tuned a 144-thread Intel Xeon platform for real-time workloads and wrote C tools to measure scheduling latency with cyclictest.</p>
+          <details><summary>How it works</summary><p>I isolated application CPUs from interrupt handling, configured cache partitions and synchronized clocks with PTP. On Sierra Forest servers, I cut interrupt vectors per node from 576 to 128.</p></details>
+        </article>
+        <article data-category="open">
+          <img src="img/world/checks.png" alt=""><small>CI · Kubernetes SIG Windows</small>
+          <h3>Windows CI recovery</h3>
+          <p>I traced failures in the Windows unit tests to an unavailable Azure CLI repository. I reported the break and proposed the fallback that maintainers adopted.</p>
+          <a class="text-link" href="https://github.com/kubernetes-sigs/windows-testing/pull/605">See the discussion ↗</a>
+        </article>
+        <article data-category="cloud">
+          <img src="img/world/database.png" alt=""><small>Oracle · Database reliability</small>
+          <h3>Live database migration</h3>
+          <p>I led a hardware migration for the real-time billing database serving millions of subscribers. The service stayed online throughout the move.</p>
+          <details><summary>How it works</summary><p>I evaluated Data Guard, export and import, and in-place options. I co-wrote the migration runbook with Oracle and increased capacity across three production clusters.</p></details>
+        </article>
+        <article data-category="personal">
+          <img src="img/world/globe.png" alt=""><small>UDP · Networking</small>
+          <h3>DNS server</h3>
+          <p>I built a DNS server that parses queries, encodes A, AAAA and CNAME records, and forwards requests to upstream resolvers.</p>
+          <details><summary>How it works</summary><p>A UDP listener reads the header and question from each packet. The decoder follows compression pointers so multiple records can share parts of a domain name.</p></details>
+        </article>
+        <article data-category="personal">
+          <img src="img/world/files.png" alt=""><small>Peer-to-peer · Concurrency</small>
+          <h3>BitTorrent client</h3>
+          <p>I wrote a client that reads torrent metadata, discovers peers and downloads pieces in parallel before reassembling the file.</p>
+          <details><summary>How it works</summary><p>The client decodes bencoded metadata and contacts the tracker for peers. It manages the handshake and connections, then uses multiple threads to retrieve pieces.</p></details>
+        </article>
+      </div>
+    </section>
+    <section class="section contact" id="contact">
+      <div class="eyebrow"><img src="img/world/heart.png" alt=""> Tokyo, Japan</div>
+      <h2>Let’s talk</h2>
+      <p>Interested in working together or comparing notes on Linux and Kubernetes?</p>
+      <div class="contacts">
+        <a href="mailto:shubhamsamrat382jp@gmail.com">shubhamsamrat382jp@gmail.com</a>
+        <a href="tel:+817085291180">+81 70 8529 1180</a>
+      </div>
+      <button class="primary button" data-resume aria-haspopup="dialog">Choose a resume ↓</button>
+    </section>
+  </main>
+  <footer>
+    <span>© Shubham Samrat</span>
+    <a href="https://github.com/Sam071100">GitHub ↗</a>
+    <a href="https://www.linkedin.com/in/sam0711/">LinkedIn ↗</a>
+    <a href="blog.html">Blog</a>
+    <a href="#home">Back to top ↑</a>
+  </footer>
 </body>
-
 </html>

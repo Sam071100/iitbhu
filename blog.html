@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d0d2b">
+  <title>Engineering blog · Shubham Samrat</title>
+  <meta name="description" content="Engineering notes from Shubham Samrat on Linux, Kubernetes and contributing to open source.">
+  <link rel="icon" href="img/world/avatar.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="js/site.js" defer></script>
+</head>
+<body class="blog">
+  <a class="skip" href="#posts">Skip to articles</a>
+  <header class="site-header">
+    <div class="bar">
+      <a href="index.html#home" class="brand"><img src="img/world/avatar.png" alt="">Shubham<span>.dev</span></a>
+      <nav id="navigation" aria-label="Main">
+        <a href="index.html#home">Home</a>
+        <a href="index.html#journey">Journey</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="blog.html" aria-current="page">Blog</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+      <div class="tools">
+        <button class="sound" aria-label="Sound effects" title="Sound effects" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4 5.5 9H2v6h3.5l5.5 5Z"/><path class="off" d="m16 10 5 5m0-5-5 5"/><path class="on" d="M15 8q3 4 0 8m3-11q6 7 0 14"/></svg>
+        </button>
+        <button class="resume" data-resume aria-haspopup="dialog">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Resume
+        </button>
+        <button class="menu" aria-controls="navigation" aria-label="Menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main class="blog-inner">
+    <div class="blog-index" id="posts" tabindex="-1">
+      <div class="eyebrow"><img src="img/world/terminal.png" alt=""> Open source</div>
+      <h1>Engineering blog</h1>
+    </div>
+    <article class="reader" id="bootc" tabindex="-1">
+      <a class="back" href="#posts">← All posts</a>
+      <div class="blog-meta"><time datetime="2026-10-26">October 26, 2026</time> · Linux · Rust</div>
+      <h2>Why the second bootc install failed</h2>
+      <p class="intro">The first install worked. The second one failed with “No such file or directory.” A single bind mount had outlived the process that created it.</p>
+      <div class="post-body">
+        <h3>A mount left behind</h3>
+        <p>bootc installs and updates Linux systems from container images. While testing <code>bootc install --source-imgref</code> on a fresh Fedora 44 VM, I found that Podman’s storage was still mounted at <code>/run/bootc/storage</code> after the installer exited.</p>
+        <p>The problem showed up when I cleaned up the installation and tried again. The directory under <code>/ostree</code> that backed the mount was gone. The mount was still there, pointing at the deleted directory. Every retry ran into that stale path.</p>
+        <h3>Why a separate namespace wasn’t enough</h3>
+        <p>A mount namespace gives a process its own view of the filesystem. Linux also lets mounts share changes across namespaces. A new mount under a shared directory can therefore appear in a different namespace.</p>
+        <p>With <code>--source-imgref</code>, bootc skips its usual mount namespace setup. On my systemd host, both <code>/</code> and <code>/run</code> were shared. A child process created a bind mount for container storage in its own namespace, and that mount propagated back to the host.</p>
+        <h3>The fix and the test</h3>
+        <p>In the Rust code that prepares storage, I made the mount tree recursively private immediately after the child created its namespace. This kept the bind mount inside the child. I also added a booted integration test that explicitly makes the root mount shared and checks the host for a leftover mount after installation.</p>
+        <p>On fresh Fedora 44 VMs, bootc 1.17.1 left one mount behind and the next install failed. With the patch, there were zero leaked mounts and the retry succeeded.</p>
+        <p>My takeaway for future tests is to check the parent namespace after the child exits. A successful exit alone would have missed this bug.</p>
+        <p>The bootc maintainers merged <a href="https://github.com/bootc-dev/bootc/pull/2588">my patch and regression test in PR #2588 ↗</a>.</p>
+      </div>
+    </article>
+  </main>
+  <footer>
+    <span>© Shubham Samrat</span>
+    <a href="https://github.com/Sam071100">GitHub ↗</a>
+    <a href="https://www.linkedin.com/in/sam0711/">LinkedIn ↗</a>
+    <a href="index.html#contact">Contact</a>
+    <a href="#posts">All posts ↑</a>
+  </footer>
+</body>
+</html>
